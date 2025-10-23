@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            position:fixed;
+            top:0;
+            left:0;
+            width:100vw;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: darkslateblue;
+        }
+        /* header>nav {
+            background-color: purple;
+            height: 50px;
+            width: 100%;
+        } */
+        header>nav>div{
+            text-align: right;
+        }
+        header>nav>div>ul>li {
+            list-style: none;
+            display: inline-block;
+        }
+        header>nav>div>ul>li>a{
+            text-decoration: none;
+            color: white;
+            padding: 10px;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+            <ul>
+                <li><a href="#">contact</a></li>
+                <li><a href="#">service</a></li>
+                <li><a href="/about.html">about</a></li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+</body>
+</html>

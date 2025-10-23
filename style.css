@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: black;
+    height: 600vh;
+}
+
+h1  {   
+    color: white;
+    text-align: center;
+    font-size: 70px;
+    padding: 10px;
+    margin: 10px;
+}
+.main-tittle{
+    margin-top: 25px;
+}
+#bg-video   {
+    width: 100%;
+    height: 90%;
+    margin-top: 100px;
+}
+header>nav {
+    background-color: #040917;
+    width: 100%;
+    position: fixed;
+    height: 8%;
+
+}
+div#logo {
+    display: inline;
+}
+div#logo>img {
+    height: 50px;
+    position: fixed;
+    left: 18px;
+    top: 22px;
+}
+#list {
+    text-align: right;
+}
+#nav-link {
+    text-decoration: none;
+    color: white;
+    /* color: black; */
+    font-weight: 700;
+    margin-right: 20px;
+    /* padding: 10px 0 10px 0; */
+    font-size: 20px;
+    font-family: 'herculanum';
+    position: relative;
+    top: 18px;
+}
+header>nav>ul>li{
+    display: inline-block;
+}
+#nav-link2 {
+    text-decoration: none;
+    color: white;
+    /* color: black; */
+    font-weight: 700;
+    margin-right: 20px;
+    /* padding: 10px 0 10px 0; */
+    font-size: 20px;
+    font-family: 'herculanum';
+    position: relative;
+    top: 38px;
+    left: 100px;
+}
+/* main>section {
+    background-color: yellow;
+} */
+main>section>div {
+    /* border: 2px solid red; */
+    width: 95%;
+    margin: 15px 0 20px 67px;
+}
+main>section>div>h1 {
+    margin-bottom: 39px;
+}
+main>section>div>div {
+    /* border: 2px solid blue; */
+    width: 31%;
+    display: inline-block;
+    /* display: flexbox; */
+    border-radius: 12px;
+    border: 1px solid rgba(14, 14, 14, 0.18);
+}
+main>section>div>div>img {
+    width: 100%;
+    border-radius: 12px 12px 0 0;
+}
+main>section>div>div>div>p {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+}
+main>section>div>div>div>p:nth-of-type(1) {
+    padding-left: 12px;
+    letter-spacing: .1299px;
+    font-family: Graphik Webfont, -apple-system, Helvetica Neue, Droid Sans, Arial, "sans-serif";
+    font-size: 12.99px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: whitesmoke;
+}
+main>section>div>div>div>p:nth-of-type(2) {
+    padding-left: 12px;
+    letter-spacing: .09505px;
+    font-family: Graphik Webfont, -apple-system, Helvetica Neue, Droid Sans, Arial, "sans-serif";
+    font-size: 19.01px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: whitesmoke;
+}
+main>section>div>div>div>p:nth-of-type(3) {
+    padding-left: 12px;
+    letter-spacing: .1299px;
+    font-family: Graphik Webfont, -apple-system, Helvetica Neue, Droid Sans, Arial, "sans-serif";
+    font-size: 12.99px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: whitesmoke;
+}
+main>section>div>div:hover {
+    box-shadow: 5px 5px  gray;
+}
+main>section>div>div:nth-of-type(2) {
+    margin-left: 12px;
+}
+main>section>div>div:nth-of-type(3) {
+    margin-left: 12px;
+}
+
